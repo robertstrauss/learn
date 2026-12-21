@@ -1,0 +1,11 @@
+{
+  "name": "@robertstrauss/learn-knowledge",
+  "version": "0.1.0",
+  "description": "Local, shared knowledge graphs and evidence-backed learner models",
+  "type": "module",
+  "engines": { "node": ">=22.13.0" },
+  "exports": { ".": { "types": "./knowledge/index.d.ts", "default": "./knowledge/index.js" } },
+  "bin": { "learn-knowledge": "./knowledge/cli.js" },
+  "files": ["knowledge", "README.md"],
+  "scripts": { "test": "node --test tests/*.test.js" }
+}

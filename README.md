@@ -37,3 +37,9 @@ Then open pi in that directory. (Or copy the pieces you want into your existing 
 You can run the system without subagents. The main session does the teaching. You just lose the researcher (truth verification) and the generated visuals.
 
 The teaching skill is written for one learner (me). Edit the skill to fit how you learn best.
+
+## Shared knowledge and learner memory
+
+This fork adds an evidence-backed local store shared with LearnHarness. The teaching extension records learner evidence and exposes structured graph/assessment tools. Data defaults to `~/.learn/`, independently of the project checkout, with configurable database location and learner identity.
+
+See [configuration, model semantics, export/editing and limitations](knowledge/README.md). Run `npm test` for isolated store/capture tests; no real learner profile is used.
