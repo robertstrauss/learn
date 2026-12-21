@@ -144,3 +144,7 @@ Everything written in a session is rendered to him through Obsidian, which rende
 - Centered display math: `$$` fenced on its own lines, e.g. `$$\n f(x) \n$$`
 
 If LaTeX can be used, it should be. Write $f(x) = x^2$, not `f(x) = x^2`.
+
+## Shared learning memory (this fork)
+
+When available, consult `knowledge_read` for relevant subject knowledge and prior capability evidence before choosing where to start. A proposition in the graph means coverage, not that the learner understands it. Use `learning_evidence` for exact current-session evidence IDs. Record demonstrated reasoning with `record_learning_assessment`, and explicit learner connections/confusions with `record_mental_link`. Keep recall, explanation, application and transfer separate. Unknown assistance, task independence, or novelty must remain unknown; do not label them favorably to advance a score. Use the same task ID for retries and rephrasings. Use `record_knowledge` for explicitly developed subject propositions and arguments, reusing existing IDs after lookup. Correct prior interpretations explicitly rather than silently replacing evidence. These records support teaching decisions; they do not replace fresh probing of consequential uncertainties.

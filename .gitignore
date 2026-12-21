@@ -16,3 +16,8 @@ __pycache__/
 # Runtime state
 .memory/
 *.log
+
+# Universal learning store stays outside version control
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
